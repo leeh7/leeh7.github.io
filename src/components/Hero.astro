@@ -148,6 +148,18 @@ import { siteConfig } from "../config";
       >
         {siteConfig.title}
       </p>
+      {
+        siteConfig.resumeUrl && (
+          <a
+            href={siteConfig.resumeUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-block mt-6 sm:mt-8 mb-16 md:mb-0 px-5 sm:px-6 py-2.5 sm:py-3 rounded-full bg-[var(--accent-color)] text-white text-sm sm:text-base font-medium hover:bg-gray-900 transition-colors duration-300 animate-fade-in animation-delay-400"
+          >
+            Download Resume
+          </a>
+        )
+      }
     </div>
   </div>
   <div
